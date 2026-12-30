@@ -1,0 +1,78 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "cbbf0cca24c0505801d9",
+ "position": {
+  "x": 646,
+  "y": 490,
+  "z": 1500,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1500
+ },
+ "visual": {
+  "visualType": "donutChart",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimPlant"
+          }
+         },
+         "Property": "state"
+        }
+       },
+       "queryRef": "DimPlant.state",
+       "nativeQueryRef": "state"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Energy MWh"
+        }
+       },
+       "queryRef": "FactGeneration.Energy MWh",
+       "nativeQueryRef": "Energy MWh"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Energy share by state'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

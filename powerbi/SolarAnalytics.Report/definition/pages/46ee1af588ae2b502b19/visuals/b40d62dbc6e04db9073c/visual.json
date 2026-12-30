@@ -1,0 +1,78 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "b40d62dbc6e04db9073c",
+ "position": {
+  "x": 16,
+  "y": 256,
+  "z": 1000,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1000
+ },
+ "visual": {
+  "visualType": "clusteredColumnChart",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimPlant"
+          }
+         },
+         "Property": "plant_id"
+        }
+       },
+       "queryRef": "DimPlant.plant_id",
+       "nativeQueryRef": "plant_id"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Installed Capacity MW"
+        }
+       },
+       "queryRef": "FactGeneration.Installed Capacity MW",
+       "nativeQueryRef": "Installed Capacity MW"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Installed capacity (MW)'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

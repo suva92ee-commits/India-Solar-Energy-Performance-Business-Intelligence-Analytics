@@ -1,0 +1,10 @@
+plant_id,plant_name,state,ac_mw,dc_mwp
+RJ01,Rajasthan Demo Plant RJ01,Rajasthan,100,125.0
+RJ02,Rajasthan Demo Plant RJ02,Rajasthan,75,93.75
+GJ01,Gujarat Demo Plant GJ01,Gujarat,100,125.0
+TN01,Tamil Nadu Demo Plant TN01,Tamil Nadu,50,62.5
+KA01,Karnataka Demo Plant KA01,Karnataka,75,93.75
+MH01,Maharashtra Demo Plant MH01,Maharashtra,50,62.5
+AP01,Andhra Pradesh Demo Plant AP01,Andhra Pradesh,75,93.75
+TS01,Telangana Demo Plant TS01,Telangana,50,62.5
+WB01,West Bengal Demo Plant WB01,West Bengal,25,31.25

@@ -1,0 +1,78 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "bf1c9eb43b1a99412bcb",
+ "position": {
+  "x": 646,
+  "y": 256,
+  "z": 1300,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1300
+ },
+ "visual": {
+  "visualType": "clusteredBarChart",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimPlant"
+          }
+         },
+         "Property": "state"
+        }
+       },
+       "queryRef": "DimPlant.state",
+       "nativeQueryRef": "state"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Energy MWh"
+        }
+       },
+       "queryRef": "FactGeneration.Energy MWh",
+       "nativeQueryRef": "Energy MWh"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Energy by state (MWh)'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

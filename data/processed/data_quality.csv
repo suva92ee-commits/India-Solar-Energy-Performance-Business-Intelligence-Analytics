@@ -1,0 +1,5 @@
+check,value
+Raw rows,32925
+Duplicate rows removed,75
+Missing AC values imputed,120
+Clean rows,32850

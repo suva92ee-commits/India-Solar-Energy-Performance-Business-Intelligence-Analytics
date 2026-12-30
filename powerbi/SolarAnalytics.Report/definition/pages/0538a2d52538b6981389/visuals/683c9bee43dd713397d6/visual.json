@@ -1,0 +1,78 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "683c9bee43dd713397d6",
+ "position": {
+  "x": 646,
+  "y": 256,
+  "z": 1100,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1100
+ },
+ "visual": {
+  "visualType": "clusteredBarChart",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimInverter"
+          }
+         },
+         "Property": "inverter_id"
+        }
+       },
+       "queryRef": "DimInverter.inverter_id",
+       "nativeQueryRef": "inverter_id"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Conversion Efficiency %"
+        }
+       },
+       "queryRef": "FactGeneration.Conversion Efficiency %",
+       "nativeQueryRef": "Conversion Efficiency %"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Conversion efficiency by inverter'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

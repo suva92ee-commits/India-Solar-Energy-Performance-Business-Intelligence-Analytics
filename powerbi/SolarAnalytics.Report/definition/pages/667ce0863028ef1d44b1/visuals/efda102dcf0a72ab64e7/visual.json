@@ -1,0 +1,37 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "efda102dcf0a72ab64e7",
+ "position": {
+  "x": 646,
+  "y": 490,
+  "z": 1300,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1300
+ },
+ "visual": {
+  "visualType": "textbox",
+  "drillFilterOtherVisuals": true,
+  "objects": {
+   "general": [
+    {
+     "properties": {
+      "paragraphs": [
+       {
+        "textRuns": [
+         {
+          "value": "Actions: 1) Inspect inverters flagged on Inverter Analytics. 2) Compare GJ01 cleaning interval with other plants. 3) Review recurring trip and cooling faults. Verify each on site before acting.",
+          "textStyle": {
+           "fontSize": "12pt",
+           "color": "#FFFFFF"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

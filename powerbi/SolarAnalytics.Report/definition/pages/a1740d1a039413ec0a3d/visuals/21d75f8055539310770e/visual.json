@@ -1,0 +1,114 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "21d75f8055539310770e",
+ "position": {
+  "x": 16,
+  "y": 490,
+  "z": 1200,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1200
+ },
+ "visual": {
+  "visualType": "scatterChart",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimDate"
+          }
+         },
+         "Property": "Month"
+        }
+       },
+       "queryRef": "DimDate.Month",
+       "nativeQueryRef": "Month"
+      }
+     ]
+    },
+    "Series": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimPlant"
+          }
+         },
+         "Property": "plant_id"
+        }
+       },
+       "queryRef": "DimPlant.plant_id",
+       "nativeQueryRef": "plant_id"
+      }
+     ]
+    },
+    "X": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactWeather"
+          }
+         },
+         "Property": "Avg POA kWh/m2"
+        }
+       },
+       "queryRef": "FactWeather.Avg POA kWh/m2",
+       "nativeQueryRef": "Avg POA kWh/m2"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Energy MWh"
+        }
+       },
+       "queryRef": "FactGeneration.Energy MWh",
+       "nativeQueryRef": "Energy MWh"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Irradiation vs energy (plant-month)'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

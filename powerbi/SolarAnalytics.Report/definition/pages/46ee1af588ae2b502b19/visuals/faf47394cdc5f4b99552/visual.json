@@ -1,0 +1,37 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "faf47394cdc5f4b99552",
+ "position": {
+  "x": 16,
+  "y": 10,
+  "z": 0,
+  "width": 520,
+  "height": 46,
+  "tabOrder": 0
+ },
+ "visual": {
+  "visualType": "textbox",
+  "drillFilterOtherVisuals": true,
+  "objects": {
+   "general": [
+    {
+     "properties": {
+      "paragraphs": [
+       {
+        "textRuns": [
+         {
+          "value": "Plant Performance",
+          "textStyle": {
+           "fontSize": "18pt",
+           "color": "#F5C518"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

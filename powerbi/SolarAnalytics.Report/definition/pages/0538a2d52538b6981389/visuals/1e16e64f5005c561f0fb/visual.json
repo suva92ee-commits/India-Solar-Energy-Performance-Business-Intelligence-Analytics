@@ -1,0 +1,75 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "1e16e64f5005c561f0fb",
+ "position": {
+  "x": 540,
+  "y": 62,
+  "z": 400,
+  "width": 250,
+  "height": 66,
+  "tabOrder": 400
+ },
+ "visual": {
+  "visualType": "slicer",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Values": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimDate"
+          }
+         },
+         "Property": "Month"
+        }
+       },
+       "queryRef": "DimDate.Month",
+       "nativeQueryRef": "Month"
+      }
+     ]
+    }
+   }
+  },
+  "objects": {
+   "data": [
+    {
+     "properties": {
+      "mode": {
+       "expr": {
+        "Literal": {
+         "Value": "'Dropdown'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Month'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

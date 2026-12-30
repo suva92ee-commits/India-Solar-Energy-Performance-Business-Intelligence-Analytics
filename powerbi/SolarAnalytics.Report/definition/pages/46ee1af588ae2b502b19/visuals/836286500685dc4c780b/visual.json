@@ -1,0 +1,130 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "836286500685dc4c780b",
+ "position": {
+  "x": 16,
+  "y": 490,
+  "z": 1200,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1200
+ },
+ "visual": {
+  "visualType": "tableEx",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Values": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimPlant"
+          }
+         },
+         "Property": "plant_id"
+        }
+       },
+       "queryRef": "DimPlant.plant_id",
+       "nativeQueryRef": "plant_id"
+      },
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimPlant"
+          }
+         },
+         "Property": "state"
+        }
+       },
+       "queryRef": "DimPlant.state",
+       "nativeQueryRef": "state"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Energy MWh"
+        }
+       },
+       "queryRef": "FactGeneration.Energy MWh",
+       "nativeQueryRef": "Energy MWh"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Performance Ratio %"
+        }
+       },
+       "queryRef": "FactGeneration.Performance Ratio %",
+       "nativeQueryRef": "Performance Ratio %"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "CUF %"
+        }
+       },
+       "queryRef": "FactGeneration.CUF %",
+       "nativeQueryRef": "CUF %"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Actual vs Expected %"
+        }
+       },
+       "queryRef": "FactGeneration.Actual vs Expected %",
+       "nativeQueryRef": "Actual vs Expected %"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Plant performance and underperformance'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

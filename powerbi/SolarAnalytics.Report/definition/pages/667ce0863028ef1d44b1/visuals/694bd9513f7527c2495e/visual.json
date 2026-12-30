@@ -1,0 +1,78 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "694bd9513f7527c2495e",
+ "position": {
+  "x": 16,
+  "y": 256,
+  "z": 1000,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1000
+ },
+ "visual": {
+  "visualType": "clusteredBarChart",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactDowntime"
+          }
+         },
+         "Property": "cause"
+        }
+       },
+       "queryRef": "FactDowntime.cause",
+       "nativeQueryRef": "cause"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactDowntime"
+          }
+         },
+         "Property": "Event Hours"
+        }
+       },
+       "queryRef": "FactDowntime.Event Hours",
+       "nativeQueryRef": "Event Hours"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Downtime hours by cause'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

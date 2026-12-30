@@ -1,0 +1,38 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "1881318dea5bb928ef30",
+ "position": {
+  "x": 1066,
+  "y": 140,
+  "z": 1100,
+  "width": 198,
+  "height": 104,
+  "tabOrder": 1100
+ },
+ "visual": {
+  "visualType": "cardVisual",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Data": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Plants Reporting"
+        }
+       },
+       "queryRef": "FactGeneration.Plants Reporting",
+       "nativeQueryRef": "Plants Reporting"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

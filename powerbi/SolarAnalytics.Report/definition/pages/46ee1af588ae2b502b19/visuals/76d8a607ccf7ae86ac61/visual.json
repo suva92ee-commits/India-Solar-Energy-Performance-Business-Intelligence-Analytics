@@ -1,0 +1,78 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "76d8a607ccf7ae86ac61",
+ "position": {
+  "x": 646,
+  "y": 256,
+  "z": 1100,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1100
+ },
+ "visual": {
+  "visualType": "clusteredColumnChart",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimPlant"
+          }
+         },
+         "Property": "plant_id"
+        }
+       },
+       "queryRef": "DimPlant.plant_id",
+       "nativeQueryRef": "plant_id"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Specific Yield kWh/kWp"
+        }
+       },
+       "queryRef": "FactGeneration.Specific Yield kWh/kWp",
+       "nativeQueryRef": "Specific Yield kWh/kWp"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Specific yield (kWh/kWp)'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

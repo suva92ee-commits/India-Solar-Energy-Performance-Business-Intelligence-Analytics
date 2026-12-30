@@ -1,0 +1,92 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "6bfdd7a59b5469ea963a",
+ "position": {
+  "x": 646,
+  "y": 256,
+  "z": 1100,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1100
+ },
+ "visual": {
+  "visualType": "lineChart",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimDate"
+          }
+         },
+         "Property": "Month"
+        }
+       },
+       "queryRef": "DimDate.Month",
+       "nativeQueryRef": "Month"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactWeather"
+          }
+         },
+         "Property": "Avg Ambient C"
+        }
+       },
+       "queryRef": "FactWeather.Avg Ambient C",
+       "nativeQueryRef": "Avg Ambient C"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactWeather"
+          }
+         },
+         "Property": "Avg Module C"
+        }
+       },
+       "queryRef": "FactWeather.Avg Module C",
+       "nativeQueryRef": "Avg Module C"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Ambient and module temperature'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

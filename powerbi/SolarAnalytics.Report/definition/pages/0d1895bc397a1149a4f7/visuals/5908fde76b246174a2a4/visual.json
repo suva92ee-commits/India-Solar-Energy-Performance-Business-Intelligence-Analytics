@@ -1,0 +1,97 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "5908fde76b246174a2a4",
+ "position": {
+  "x": 16,
+  "y": 256,
+  "z": 1200,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1200
+ },
+ "visual": {
+  "visualType": "lineChart",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimDate"
+          }
+         },
+         "Property": "Month"
+        }
+       },
+       "queryRef": "DimDate.Month",
+       "nativeQueryRef": "Month"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Energy MWh"
+        }
+       },
+       "queryRef": "FactGeneration.Energy MWh",
+       "nativeQueryRef": "Energy MWh"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Expected MWh"
+        }
+       },
+       "queryRef": "FactGeneration.Expected MWh",
+       "nativeQueryRef": "Expected MWh"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Title Overview"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

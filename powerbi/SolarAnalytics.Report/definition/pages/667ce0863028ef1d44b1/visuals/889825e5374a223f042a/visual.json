@@ -1,0 +1,102 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "889825e5374a223f042a",
+ "position": {
+  "x": 16,
+  "y": 490,
+  "z": 1200,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1200
+ },
+ "visual": {
+  "visualType": "tableEx",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Values": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactMaintenance"
+          }
+         },
+         "Property": "date"
+        }
+       },
+       "queryRef": "FactMaintenance.date",
+       "nativeQueryRef": "date"
+      },
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactMaintenance"
+          }
+         },
+         "Property": "plant_id"
+        }
+       },
+       "queryRef": "FactMaintenance.plant_id",
+       "nativeQueryRef": "plant_id"
+      },
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactMaintenance"
+          }
+         },
+         "Property": "maintenance_type"
+        }
+       },
+       "queryRef": "FactMaintenance.maintenance_type",
+       "nativeQueryRef": "maintenance_type"
+      },
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactMaintenance"
+          }
+         },
+         "Property": "activity"
+        }
+       },
+       "queryRef": "FactMaintenance.activity",
+       "nativeQueryRef": "activity"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Maintenance events'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

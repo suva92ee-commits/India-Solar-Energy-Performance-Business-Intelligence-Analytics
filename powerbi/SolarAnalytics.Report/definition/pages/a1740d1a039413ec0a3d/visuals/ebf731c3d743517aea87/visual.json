@@ -1,0 +1,78 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "ebf731c3d743517aea87",
+ "position": {
+  "x": 646,
+  "y": 490,
+  "z": 1300,
+  "width": 618,
+  "height": 222,
+  "tabOrder": 1300
+ },
+ "visual": {
+  "visualType": "clusteredColumnChart",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimDate"
+          }
+         },
+         "Property": "Season"
+        }
+       },
+       "queryRef": "DimDate.Season",
+       "nativeQueryRef": "Season"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Performance Ratio %"
+        }
+       },
+       "queryRef": "FactGeneration.Performance Ratio %",
+       "nativeQueryRef": "Performance Ratio %"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Seasonal Performance Ratio'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

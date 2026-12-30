@@ -1,0 +1,38 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "69e85fa5d63de9dcd044",
+ "position": {
+  "x": 16,
+  "y": 140,
+  "z": 600,
+  "width": 303,
+  "height": 104,
+  "tabOrder": 600
+ },
+ "visual": {
+  "visualType": "cardVisual",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Data": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactWeather"
+          }
+         },
+         "Property": "Avg POA kWh/m2"
+        }
+       },
+       "queryRef": "FactWeather.Avg POA kWh/m2",
+       "nativeQueryRef": "Avg POA kWh/m2"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

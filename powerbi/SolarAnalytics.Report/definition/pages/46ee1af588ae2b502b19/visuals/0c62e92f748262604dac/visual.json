@@ -1,0 +1,75 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "0c62e92f748262604dac",
+ "position": {
+  "x": 16,
+  "y": 62,
+  "z": 200,
+  "width": 250,
+  "height": 66,
+  "tabOrder": 200
+ },
+ "visual": {
+  "visualType": "slicer",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Values": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimPlant"
+          }
+         },
+         "Property": "state"
+        }
+       },
+       "queryRef": "DimPlant.state",
+       "nativeQueryRef": "state"
+      }
+     ]
+    }
+   }
+  },
+  "objects": {
+   "data": [
+    {
+     "properties": {
+      "mode": {
+       "expr": {
+        "Literal": {
+         "Value": "'Dropdown'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'State'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

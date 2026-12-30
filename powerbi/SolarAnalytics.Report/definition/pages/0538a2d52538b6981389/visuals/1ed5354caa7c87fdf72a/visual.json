@@ -1,0 +1,130 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "1ed5354caa7c87fdf72a",
+ "position": {
+  "x": 16,
+  "y": 490,
+  "z": 1200,
+  "width": 1248,
+  "height": 222,
+  "tabOrder": 1200
+ },
+ "visual": {
+  "visualType": "tableEx",
+  "drillFilterOtherVisuals": true,
+  "query": {
+   "queryState": {
+    "Values": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimInverter"
+          }
+         },
+         "Property": "inverter_id"
+        }
+       },
+       "queryRef": "DimInverter.inverter_id",
+       "nativeQueryRef": "inverter_id"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Energy MWh"
+        }
+       },
+       "queryRef": "FactGeneration.Energy MWh",
+       "nativeQueryRef": "Energy MWh"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Performance Ratio %"
+        }
+       },
+       "queryRef": "FactGeneration.Performance Ratio %",
+       "nativeQueryRef": "Performance Ratio %"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "PR Gap vs Plant"
+        }
+       },
+       "queryRef": "FactGeneration.PR Gap vs Plant",
+       "nativeQueryRef": "PR Gap vs Plant"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Conversion Efficiency %"
+        }
+       },
+       "queryRef": "FactGeneration.Conversion Efficiency %",
+       "nativeQueryRef": "Conversion Efficiency %"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactGeneration"
+          }
+         },
+         "Property": "Downtime Hours"
+        }
+       },
+       "queryRef": "FactGeneration.Downtime Hours",
+       "nativeQueryRef": "Downtime Hours"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Inverter ranking (sort by PR Gap vs Plant to find low output)'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

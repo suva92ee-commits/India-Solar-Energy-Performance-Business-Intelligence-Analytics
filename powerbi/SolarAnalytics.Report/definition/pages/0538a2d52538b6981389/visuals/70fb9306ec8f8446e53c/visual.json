@@ -1,0 +1,37 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+ "name": "70fb9306ec8f8446e53c",
+ "position": {
+  "x": 808,
+  "y": 78,
+  "z": 500,
+  "width": 456,
+  "height": 36,
+  "tabOrder": 500
+ },
+ "visual": {
+  "visualType": "textbox",
+  "drillFilterOtherVisuals": true,
+  "objects": {
+   "general": [
+    {
+     "properties": {
+      "paragraphs": [
+       {
+        "textRuns": [
+         {
+          "value": "SYNTHETIC demonstration data. Fictional plants.",
+          "textStyle": {
+           "fontSize": "10pt",
+           "color": "#E5A0A0"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}
